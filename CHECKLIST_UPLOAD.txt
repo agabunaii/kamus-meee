@@ -1,0 +1,88 @@
+═══════════════════════════════════════════════════════════
+  CHECKLIST UPLOAD KE GITHUB - KAMUS BAHASA MEE/EKARI
+═══════════════════════════════════════════════════════════
+
+📦 CARA UPLOAD:
+═══════════════════════════════════════════════════════════
+
+1. Buka: https://github.com/new
+2. Repository name: kamus-mee
+3. Pilih: Public
+4. Klik: "Create repository"
+5. Klik: "uploading an existing file"
+6. Buka folder: C:\data\kamus-bahasa-mee_ekari\kamus-bahasa-mee_ekari
+7. Tekan: Ctrl + A (pilih semua)
+8. Drag & drop ke browser
+9. Tunggu upload selesai (2-5 menit)
+10. Commit message: "Initial commit"
+11. Klik: "Commit changes"
+
+═══════════════════════════════════════════════════════════
+✅ FILE PENTING YANG HARUS ADA:
+═══════════════════════════════════════════════════════════
+
+FOLDER:
+[ ] .github/workflows/deploy.yml
+[ ] components/ (semua file .tsx)
+[ ] public/ (404.html, manifest.json, sw.js)
+[ ] utils/gemini.ts
+
+FILE ROOT:
+[ ] .gitignore
+[ ] .nojekyll
+[ ] App.tsx
+[ ] index.tsx
+[ ] index.html
+[ ] data.ts (DATABASE KAMUS - PENTING!)
+[ ] types.ts
+[ ] vite.config.ts (base: /kamus-mee/)
+[ ] package.json
+[ ] package-lock.json
+[ ] tsconfig.json
+[ ] capacitor.config.ts
+[ ] README.md
+
+═══════════════════════════════════════════════════════════
+❌ FILE YANG TIDAK PERLU (SUDAH DI-IGNORE):
+═══════════════════════════════════════════════════════════
+
+[ ] node_modules/ (folder besar)
+[ ] dist/ (akan di-build otomatis)
+[ ] android/build/
+[ ] android/.gradle/
+[ ] android/*.keystore (SENSITIF)
+[ ] android/key.properties (SENSITIF)
+[ ] .env.local (SENSITIF)
+
+═══════════════════════════════════════════════════════════
+⚙️ SETELAH UPLOAD:
+═══════════════════════════════════════════════════════════
+
+1. Klik tab: Settings
+2. Klik menu: Pages (kiri)
+3. Source: GitHub Actions (PENTING!)
+4. Klik: Save
+5. Klik tab: Actions
+6. Tunggu workflow selesai (✅ hijau, 2-5 menit)
+7. Buka: https://mranselustunai894-design.github.io/kamus-mee/
+8. Jika blank: Ctrl + Shift + R (clear cache)
+
+═══════════════════════════════════════════════════════════
+📊 ESTIMASI:
+═══════════════════════════════════════════════════════════
+
+Total file: ~50-60 files
+Ukuran: ~5-9 MB
+Waktu upload: 2-5 menit
+Waktu deploy: 2-5 menit
+
+═══════════════════════════════════════════════════════════
+✅ STATUS: SIAP UPLOAD!
+═══════════════════════════════════════════════════════════
+
+Semua file sudah benar dan siap untuk di-upload ke GitHub.
+Tidak ada error. Build berhasil. Konfigurasi sudah benar.
+
+TINGGAL UPLOAD DAN APLIKASI AKAN ONLINE! 🎉
+
+═══════════════════════════════════════════════════════════
